@@ -1,0 +1,15 @@
+*.pyc
+*.pkl
+*.npy
+*.png
+*.pt
+*.sh
+*.pdf
+*.h5py
+*.o
+*.dat
+*.gp
+.venv/*
+models/*
+data/*
+tutorials/*
